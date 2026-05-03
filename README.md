@@ -1,1 +1,1 @@
-# arc-universal-pay
+# arc-universal-paytg
